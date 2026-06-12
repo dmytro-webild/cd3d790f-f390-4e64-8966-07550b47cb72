@@ -75,10 +75,9 @@ export default function HomePage() {
           ]} 
           buttonAnimation="slide-up" 
           background={{"variant":"sparkles-gradient"}} 
-          imageSrc={resolveAsset('http://img.b2bpic.net/free-photo/top-photo-camera-laptop-wooden-background_482257-35224.jpg')} 
-          imageAlt={resolveAltText('http://img.b2bpic.net/free-photo/top-photo-camera-laptop-wooden-background_482257-35224.jpg')} 
+          imageSrc={resolveAsset('asset://hero-main-display')} 
+          imageAlt={resolveAltText('asset://hero-main-display')} 
           mediaAnimation="blur-reveal" 
-          useInvertedBackground={false} 
           ariaLabel="Hero section showcasing Playbook Studios" 
         />
       </div>
@@ -94,12 +93,12 @@ export default function HomePage() {
           textboxLayout="default" 
           useInvertedBackground={true} 
           products={[
-            {"id":"smartwatch-pro","name":"Zenith Smartwatch Pro","price":"$299.00","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/extreme-closeup-asian-sportswoman-checking-pulse-with-electronic-device_1098-18984.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/extreme-closeup-asian-sportswoman-checking-pulse-with-electronic-device_1098-18984.jpg'),"rating":5},
-            {"id":"auralux-headphones","name":"Auralux Noise-Canceling Headphones","price":"$349.00","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/headphones-stereo-equipment-single-object-technology-generated-by-ai_188544-10146.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/headphones-stereo-equipment-single-object-technology-generated-by-ai_188544-10146.jpg'),"rating":4},
-            {"id":"pulse-speaker","name":"Pulse Portable Bluetooth Speaker","price":"$129.00","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/high-angle-smart-speaker-home_23-2150171766.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/high-angle-smart-speaker-home_23-2150171766.jpg'),"rating":5},
-            {"id":"phantom-controller","name":"Phantom Gaming Controller","price":"$79.00","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/view-3d-video-games-device_23-2151005852.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/view-3d-video-games-device_23-2151005852.jpg'),"rating":4},
-            {"id":"cleanbot-robo","name":"CleanBot Robotic Vacuum","price":"$499.00","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/smart-home-automation-futuristic-robot-kitchen_23-2152000898.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/smart-home-automation-futuristic-robot-kitchen_23-2152000898.jpg'),"rating":5},
-            {"id":"skymaster-drone","name":"SkyMaster Mini Drone","price":"$229.00","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/modern-drone-flying-rocky-seacoast_657883-108.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/modern-drone-flying-rocky-seacoast_657883-108.jpg'),"rating":4}
+            {"id":"smartwatch-pro","name":"Zenith Smartwatch Pro","price":"$299.00","imageSrc":resolveAsset('asset://product-1'),"imageAlt":resolveAltText('asset://product-1'),"rating":5},
+            {"id":"auralux-headphones","name":"Auralux Noise-Canceling Headphones","price":"$349.00","imageSrc":resolveAsset('asset://product-2'),"imageAlt":resolveAltText('asset://product-2'),"rating":4},
+            {"id":"pulse-speaker","name":"Pulse Portable Bluetooth Speaker","price":"$129.00","imageSrc":resolveAsset('asset://product-3'),"imageAlt":resolveAltText('asset://product-3'),"rating":5},
+            {"id":"phantom-controller","name":"Phantom Gaming Controller","price":"$79.00","imageSrc":resolveAsset('asset://product-4'),"imageAlt":resolveAltText('asset://product-4'),"rating":4},
+            {"id":"cleanbot-robo","name":"CleanBot Robotic Vacuum","price":"$499.00","imageSrc":resolveAsset('asset://product-5'),"imageAlt":resolveAltText('asset://product-5'),"rating":5},
+            {"id":"skymaster-drone","name":"SkyMaster Mini Drone","price":"$229.00","imageSrc":resolveAsset('asset://product-6'),"imageAlt":resolveAltText('asset://product-6'),"rating":4}
           ]} 
         />
       </div>
@@ -113,10 +112,10 @@ export default function HomePage() {
           textboxLayout="default" 
           useInvertedBackground={false} 
           features={[
-            {"title":"Intuitive Interfacing","description":"Seamlessly interact with your devices through advanced haptic feedback and responsive controls.","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/digital-training-innovation-concept-with-futuristic-interface-screens_1134-352.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/digital-training-innovation-concept-with-futuristic-interface-screens_1134-352.jpg'),"buttonIcon":ArrowRight},
-            {"title":"Seamless Security","description":"Protect your data and privacy with state-of-the-art biometric authentication and encryption.","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/identification-scanning-system_53876-89015.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/identification-scanning-system_53876-89015.jpg'),"buttonIcon":ArrowRight},
-            {"title":"Effortless Power","description":"Experience next-generation wireless charging and long-lasting battery life across all your gadgets.","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/minimalist-tech-setup-with-smartwatch_58702-17216.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/minimalist-tech-setup-with-smartwatch_58702-17216.jpg'),"buttonIcon":ArrowRight},
-            {"title":"Intelligent Ecosystem","description":"Build a cohesive smart environment where all your devices communicate and automate tasks.","imageSrc":resolveAsset('http://img.b2bpic.net/free-photo/augmented-reality-engineer-examining-holographic-machine_23-2152006121.jpg'),"imageAlt":resolveAltText('http://img.b2bpic.net/free-photo/augmented-reality-engineer-examining-holographic-machine_23-2152006121.jpg'),"buttonIcon":ArrowRight}
+            {"title":"Intuitive Interfacing","description":"Seamlessly interact with your devices through advanced haptic feedback and responsive controls.","imageSrc":resolveAsset('asset://feature-1'),"imageAlt":resolveAltText('asset://feature-1'),"buttonIcon":ArrowRight},
+            {"title":"Seamless Security","description":"Protect your data and privacy with state-of-the-art biometric authentication and encryption.","imageSrc":resolveAsset('asset://feature-2'),"imageAlt":resolveAltText('asset://feature-2'),"buttonIcon":ArrowRight},
+            {"title":"Effortless Power","description":"Experience next-generation wireless charging and long-lasting battery life across all your gadgets.","imageSrc":resolveAsset('asset://feature-3'),"imageAlt":resolveAltText('asset://feature-3'),"buttonIcon":ArrowRight},
+            {"title":"Intelligent Ecosystem","description":"Build a cohesive smart environment where all your devices communicate and automate tasks.","imageSrc":resolveAsset('asset://feature-4'),"imageAlt":resolveAltText('asset://feature-4'),"buttonIcon":ArrowRight}
           ]} 
         />
       </div>
@@ -129,8 +128,8 @@ export default function HomePage() {
           description="Playbook Studios is dedicated to pushing the boundaries of technology, creating gadgets that are not just smart, but elegantly intuitive. Our passion for innovation drives us to deliver exceptional experiences." 
           subdescription="We believe in a future where technology enhances life seamlessly, without complexity. Join us on this journey of discovery and transformation." 
           icon={Award} 
-          imageSrc={resolveAsset('http://img.b2bpic.net/free-photo/macro-type-c-connector-neon-light-usb-c-plug_169016-71405.jpg')} 
-          imageAlt={resolveAltText('http://img.b2bpic.net/free-photo/macro-type-c-connector-neon-light-usb-c-plug_169016-71405.jpg')} 
+          imageSrc={resolveAsset('asset://about-image')} 
+          imageAlt={resolveAltText('asset://about-image')} 
           mediaAnimation="slide-up" 
           useInvertedBackground={true} 
         />
@@ -170,7 +169,6 @@ export default function HomePage() {
           logoText="Playbook Studios" 
           leftLink={{"text":"Privacy Policy","href":"#"}} 
           rightLink={{"text":"Terms of Service","href":"#"}} 
-          useInvertedBackground={false} 
         />
       </div>
     </ThemeProvider>
