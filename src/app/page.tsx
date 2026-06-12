@@ -60,7 +60,8 @@ export default function HomePage() {
             {"name":"About","id":"/about"},
             {"name":"Contact","id":"/contact"},
             {"name":"Login","id":"/login"},
-            {"name":"Cart","id":"/cart"}
+            {"name":"Cart","id":"/cart"},
+            {"name":"Discover Deals","id":"/products"}
           ]} 
         />
       </div>
