@@ -94,12 +94,12 @@ export default function HomePage() {
           textboxLayout="default" 
           useInvertedBackground={true} 
           products={[
-            {"id":"smartwatch-pro","name":"Zenith Smartwatch Pro","price":"$299.00","imageSrc":resolveAsset('asset://product-1'),"imageAlt":resolveAltText('asset://product-1'),"rating":5},
-            {"id":"auralux-headphones","name":"Auralux Noise-Canceling Headphones","price":"$349.00","imageSrc":resolveAsset('asset://product-2'),"imageAlt":resolveAltText('asset://product-2'),"rating":4},
-            {"id":"pulse-speaker","name":"Pulse Portable Bluetooth Speaker","price":"$129.00","imageSrc":resolveAsset('asset://product-3'),"imageAlt":resolveAltText('asset://product-3'),"rating":5},
-            {"id":"phantom-controller","name":"Phantom Gaming Controller","price":"$79.00","imageSrc":resolveAsset('asset://product-4'),"imageAlt":resolveAltText('asset://product-4'),"rating":4},
-            {"id":"cleanbot-robo","name":"CleanBot Robotic Vacuum","price":"$499.00","imageSrc":resolveAsset('asset://product-5'),"imageAlt":resolveAltText('asset://product-5'),"rating":5},
-            {"id":"skymaster-drone","name":"SkyMaster Mini Drone","price":"$229.00","imageSrc":resolveAsset('asset://product-6'),"imageAlt":resolveAltText('asset://product-6'),"rating":4}
+            {"id":"smartwatch-pro","name":"Zenith Smartwatch Pro","price":"₹299.00","imageSrc":resolveAsset('asset://product-1'),"imageAlt":resolveAltText('asset://product-1'),"rating":5},
+            {"id":"auralux-headphones","name":"Auralux Noise-Canceling Headphones","price":"₹349.00","imageSrc":resolveAsset('asset://product-2'),"imageAlt":resolveAltText('asset://product-2'),"rating":4},
+            {"id":"pulse-speaker","name":"Pulse Portable Bluetooth Speaker","price":"₹129.00","imageSrc":resolveAsset('asset://product-3'),"imageAlt":resolveAltText('asset://product-3'),"rating":5},
+            {"id":"phantom-controller","name":"Phantom Gaming Controller","price":"₹79.00","imageSrc":resolveAsset('asset://product-4'),"imageAlt":resolveAltText('asset://product-4'),"rating":4},
+            {"id":"cleanbot-robo","name":"CleanBot Robotic Vacuum","price":"₹499.00","imageSrc":resolveAsset('asset://product-5'),"imageAlt":resolveAltText('asset://product-5'),"rating":5},
+            {"id":"skymaster-drone","name":"SkyMaster Mini Drone","price":"₹229.00","imageSrc":resolveAsset('asset://product-6'),"imageAlt":resolveAltText('asset://product-6'),"rating":4}
           ]} 
         />
       </div>
